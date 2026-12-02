@@ -7,7 +7,7 @@
 - **Data analytics & reporting:** data manipulation, analysis and visualization, turning raw data into reports and dashboards that support business decisions
 - **International remote team:** most recently worked fully remotely as part of an international team, delivering data-driven solutions aligned with business goals
 - **Business-first approach:** my Business Management background helps me focus not just on the *how*, but on the *why*, bridging the gap between data and decision-making
-- **Founder of [dataviewr.gr](https://dataviewr.gr):** designed and built a subscription web app end-to-end, from product and pricing to infrastructure, payments and launch
+- **Founder of [dataviewr.gr](https://dataviewr.gr/?utm_source=github&utm_medium=profile&utm_campaign=kostaskes):** designed and built a subscription web app end-to-end, from product and pricing to infrastructure, payments and launch
 
 ## 📂 Projects
 
