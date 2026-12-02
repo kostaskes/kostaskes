@@ -1,51 +1,51 @@
-# 👋 Hello, I'm Kostas!
+# 👋 Hi, I'm Kostas
 
-A passionate **Data Professional** with a diverse skill set in Data Manipulation, Reporting, Analysis & Visualization.
+**Data professional** with a background in **Business Management**, now building data-driven products for small businesses.
 
-My academic background is in **Business Management**, which gives me a strong foundation in strategic thinking and a business-oriented mindset. 
-This perspective allows me to bridge the gap between data and decision-making. 
-I focus not just on the *how*, but also on the *why*.  
+## 💼 Experience
 
-In my most recent role, I worked as part of an international team in a fully remote setting, delivering data-driven solutions that supported business goals and enhanced decision-making.
+- **Data analytics & reporting:** data manipulation, analysis and visualization, turning raw data into reports and dashboards that support business decisions
+- **International remote team:** most recently worked fully remotely as part of an international team, delivering data-driven solutions aligned with business goals
+- **Business-first approach:** my Business Management background helps me focus not just on the *how*, but on the *why*, bridging the gap between data and decision-making
+- **Founder of [dataviewr.gr](https://dataviewr.gr):** designed and built a subscription web app end-to-end, from product and pricing to infrastructure, payments and launch
+
+## 📂 Projects
+
+- [**dataviewr.gr**](https://dataviewr.gr)  
+  A Greek web app that helps freelancers and small businesses track income, expenses and profit. Daily income by source, recurring costs, month-over-month and year-over-year comparisons, monthly goals, net/VAT split, plus purchasing, supplier tracking and product costing for businesses. Runs in any browser and installs to the home screen.  
+  *Built with Cloudflare Workers & D1, Paddle for subscriptions.*
+
+- [**Running Analysis**](https://github.com/kostaskes/my-garmin-runs)  
+  A Python project analyzing 600+ of my running activities: performance trends, running patterns and KMeans clustering by intensity.
+
+<!-- Client website: add when it goes live
+- [**Client name**](https://example.com)  
+  Short description of the site and what it does for the business.
+-->
 
 ## 🛠️ Tools
 
-- **Programming Languages:** SQL, Python, R
-- **Tools:** PowerBI, Tableau, Looker, Excel & Google Sheets (Advanced)
-- **Libraries:** NumPy, Pandas, Matplotlib, scikit-learn, PyTorch, Tensorflow, Keras
+- **Data:** SQL, Python, R
+- **BI & Sheets:** Power BI, Tableau, Looker, Excel & Google Sheets (advanced)
+- **Libraries:** NumPy, Pandas, Matplotlib, scikit-learn, PyTorch, TensorFlow, Keras
+- **Web:** HTML, CSS, JavaScript, Cloudflare Workers & D1, Google Apps Script
 
 ## 💡 Professional Attributes
 
 - Critical and analytical thinking
 - Business-oriented mindset
-- Strong organizational and communication skills
 - High attention to detail
-- Effective time management
 - Creative and proactive problem-solving
-- Collaborative team player with a growth mindset
-
-## 🚀 What I'm Currently Doing
-
-- 📚 Actively learning and growing in the field of **Data Analytics**, with a focus on both technical skills and business applications.
-- 🧾 Running a side project where I help businesses track their finances using a custom-built gsheets template — fully automated, minimal effort, maximum impact.
-  - Check it out here 👉 [**Finance Tracker**](https://github.com/kostaskes/gsheet-financial-template)
- 
----
-
-## 📂 Projects
-
-- [**Running Analysis**](https://github.com/kostaskes/my-garmin-runs)  
-  A **Python-based personal project** that analyzes over 600 of my running activities. It provides valuable insights into performance trends, running patterns, and clusters activities based on intensity using KMeans clustering.
-
-- [**Finance Tracker**](https://github.com/kostaskes/gsheet-financial-template)  
-  A template to help businesses track their finances with an automated, minimal-effort system.
+- Strong organizational and communication skills
 
 ---
 
+> 🇬🇷 **Ήρθατε από την ιστοσελίδα ενός πελάτη μου;**
+> Φτιάχνω ιστοσελίδες και εφαρμογές για επιχειρήσεις. Στείλτε μου email στο 👉 **[k.p.kesidis@gmail.com](mailto:k.p.kesidis@gmail.com)** και θα σας απαντήσω σύντομα.
 
-## 📫 Let's Connect!
+## 📫 Let's Connect
 
-Feel free to reach out. I am always open to discussions, collaborations and opportunities.
+Always open to discussions, collaborations and new projects.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/konstantinos-kesidis/)
-
+[![Email](https://img.shields.io/badge/Email-k.p.kesidis%40gmail.com-red?logo=gmail&logoColor=white)](mailto:k.p.kesidis@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/konstantinos-kesidis/)
